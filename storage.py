@@ -25,8 +25,8 @@ def _client():
     return boto3.client(
         "s3",
         endpoint_url=os.environ["S3_ENDPOINT"],
-        aws_access_key_id=os.environ["S3_KEY_ID"],
-        aws_secret_access_key=os.environ["S3_SECRET"],
+        aws_access_key_id=os.environ["S3_KEY_ID"].strip(),
+        aws_secret_access_key=os.environ["S3_SECRET"].strip(),
         region_name=os.environ.get("S3_REGION") or None,
         config=Config(
             signature_version="s3v4",
