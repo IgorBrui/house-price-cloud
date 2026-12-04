@@ -1,0 +1,9 @@
+.env
+data/
+local_bucket/
+models/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+benchmark_result.json
